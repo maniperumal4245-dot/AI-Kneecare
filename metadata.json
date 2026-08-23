@@ -1,0 +1,6 @@
+{
+  "name": "AI-KneeCare",
+  "description": "AI-Assisted Knee Analysis for Osteoarthritis Assessment & Patient-Specific Implant Planning",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
